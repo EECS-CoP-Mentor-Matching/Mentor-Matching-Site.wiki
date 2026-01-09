@@ -35,11 +35,10 @@
 ## 📖 What is Mentor Match?
 Education and development of career paths can be a challenging experience for students.
 Establishing mentor-mentee relationships can overcome many of these challenges and can
-provide students with immense benefits, such as new knowledge, relevant study skills,
-expanded networks, and the ability to advance their careers. Community of Practice Mentor Match website is designed to create a match between people
-based on their commonalities. By using modern algorithms and matching user-identified
-attributes, Mentor Match strives to help facilitate the matching process, give the participants
-input on their pairings, and alleviate many of the stressors inherent in the matching process.
+provide students with immense benefits. 
+
+Mentor Match is a user friendly website created to facilitate the matching process, giving the participants
+input what makes a good match, and alleviating many of the stressors inherent in the matching process.
 
 ---
 
