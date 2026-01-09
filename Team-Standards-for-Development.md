@@ -35,8 +35,9 @@
 <a name="communication"></a>
 ## 💬 Team Communication Standards
 *Based on the 461 Policy.*
-* **Asynchronous First:** Use Discord for all technical discussions. Weekly meetings to discuss large picture issues.
-* **Documentation:** All architectural decisions are made during weekly team meetings, and are documented in meeting minutes.
+* **Small Technical Discussions:** Our team regularly uses Discord for small technical discussions and project updates.
+* **Weekly Group Meetings:** Our team holds weekly meetings to discuss progress, goals, and big picture items.
+* **Documentation:** All architectural decisions are made during weekly team meetings, and are documented in meeting minutes, as well as the project documents required by the course.
 
 ---
 
