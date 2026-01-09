@@ -64,7 +64,7 @@
 
 <a name="mentee-section"></a>
 ### 🎓 For Mentees
-[Explain the mentee journey: Application, Interest tags, and Outreach.]
+[Explain the mentee journey: Registration, Profile creation, and Matching.]
 <br>
 🎥 **[Watch Mentee Tutorial Video](YOUR_MENTEE_VIDEO_URL)**
 
