@@ -16,7 +16,7 @@
   
   <a href="https://www.youtube.com/watch?v=OoDtp2zc9cg">
     <button style="padding: 10px 20px; background-color: #2ea44f; color: white; border: none; border-radius: 6px; cursor: pointer;">
-      ▶ Watch Project Introduction Video
+      ▶ Watch Project Homepage Video
     </button>
   </a>
 </div>
