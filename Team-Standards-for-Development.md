@@ -11,13 +11,8 @@
   </table>
   
   <h1>Team Standards and Development</h1>
-  <p><i>Building with consistency, quality, and velocity.</i></p>
-  
-  <a href="YOUR_CI_CD_OR_DEMO_URL">
-    <button style="padding: 10px 20px; background-color: #2ea44f; color: white; border: none; border-radius: 6px; cursor: pointer;">
-      ▶ View Deployment Pipeline
-    </button>
-  </a>
+  <p><i>Building with consistency, quality, and dynamics.</i></p>
+
 </div>
 
 <hr>
