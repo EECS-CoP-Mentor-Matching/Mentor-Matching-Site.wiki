@@ -11,6 +11,7 @@
   </table>
   
   <h1>Welcome to Mentor Match</h1>
+  <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
   <a href="YOUR_VIDEO_URL">
