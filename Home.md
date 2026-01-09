@@ -8,7 +8,7 @@
     <img src="https://raw.githubusercontent.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/refs/heads/main/mentor-matching-site/src/app/happyGroup.png" width="700">
   </header>
 </div>
-<div align="center">
+<div align="left">
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
