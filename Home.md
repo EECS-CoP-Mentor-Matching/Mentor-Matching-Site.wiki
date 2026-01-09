@@ -1,12 +1,14 @@
 <div align="center">
 
-   <p align="left">
+  <p align="left">
         <img src="https://oregonstate.edu/themes/custom/madrone_homepage/logo.svg" alt="School Logo" width="150">
   </p>
   <header>
-  <h1>Welcome to Mentor Match</h1>
-
+    <h1>Welcome to Mentor Match</h1>
+    <img src="https://raw.githubusercontent.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/refs/heads/main/mentor-matching-site/src/app/happyGroup.png" width="700">
   </header>
+</div>
+<div align="center">
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
