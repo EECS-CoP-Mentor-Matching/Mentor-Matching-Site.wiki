@@ -1,16 +1,12 @@
 <div align="center">
-  <table width="100%" border="0">
-    <tr>
-      <td align="left" width="50%">
-        <img src="YOUR_PROJECT_LOGO_URL" alt="Mentor Match Logo" width="150">
-      </td>
-      <td align="right" width="50%">
-        <img src="http://www.w3.org/2000/svg" alt="School Logo" width="150">
-      </td>
-    </tr>
-  </table>
-  
+
+   <p align="left">
+        <img src="https://oregonstate.edu/themes/custom/madrone_homepage/logo.svg" alt="School Logo" width="150">
+  </p>
+  <header>
   <h1>Welcome to Mentor Match</h1>
+
+  </header>
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
