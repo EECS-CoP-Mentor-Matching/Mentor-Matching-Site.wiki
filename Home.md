@@ -49,7 +49,7 @@
 ## 🎯 Mentor Match Goals
 * **Goal 1:** Bridge the gap between classroom learning and industry experience.
 * **Goal 2:** Foster a culture of continuous networking and support.
-* **Goal 3:** Provide measurable growth tracking for participants.
+* **Goal 3:** Provide tailored matching structure for better working relationships.
 
 ---
 
