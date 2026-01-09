@@ -5,7 +5,7 @@
         <img src="YOUR_PROJECT_LOGO_URL" alt="Mentor Match Logo" width="150">
       </td>
       <td align="right" width="50%">
-        <img src="YOUR_SCHOOL_LOGO_URL" alt="School Logo" width="150">
+        <img src="http://www.w3.org/2000/svg" alt="School Logo" width="150">
       </td>
     </tr>
   </table>
