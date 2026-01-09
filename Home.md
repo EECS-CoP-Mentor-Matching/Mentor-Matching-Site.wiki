@@ -14,7 +14,7 @@
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
-  <a href="YOUR_VIDEO_URL">
+  <a href="https://www.youtube.com/watch?v=OoDtp2zc9cg">
     <button style="padding: 10px 20px; background-color: #2ea44f; color: white; border: none; border-radius: 6px; cursor: pointer;">
       ▶ Watch Project Introduction Video
     </button>
