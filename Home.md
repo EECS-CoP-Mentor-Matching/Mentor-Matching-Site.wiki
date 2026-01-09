@@ -66,5 +66,5 @@
 ### 🎓 For Mentees
 [Explain the mentee journey: Registration, Profile creation, and Matching.]
 <br>
-🎥 **[Watch Mentee Tutorial Video](YOUR_MENTEE_VIDEO_URL)**
+🎥 **[Watch Mentee Tutorial Video](https://www.youtube.com/watch?v=2ce9GaTuygM)**
 
