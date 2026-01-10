@@ -67,9 +67,9 @@ The journey for creating a Mentor profile is an easy process composed of the fol
 *  Select Demographics you would like to use in the matching process.
 *  Select Skills and Interests you would like to use in the matching process.
 *  Select Professional Experience you would like to showcase in the matching process.
-*  Review and contact the mentee(s) that fit the profile you are looking for
+*  Review and contact the mentee(s) that fit the profile you are looking for.
 *  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentee(s) of your choosing. 
-<br>
+
 🎥 **[Watch Mentor Profile Setup Video](https://www.youtube.com/watch?v=HGbV7rzwoWU)**
 
 <a name="mentee-section"></a>
