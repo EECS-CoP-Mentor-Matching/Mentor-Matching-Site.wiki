@@ -7,6 +7,7 @@ This page provides the "Big Picture" of the MentorMatch system architecture, det
 ## 1. The Big Picture (System Architecture)
 The MentorMatch system follows a **3-tier architecture** designed for scalability and clear separation of concerns, leveraging the Google Firebase ecosystem.
 
+<img width="720" height="325" alt="Website Architecture" src="https://github.com/user-attachments/assets/fdb2d255-e8dc-4b67-b460-885530092774" />
 
 
 * **Frontend:** A web-based User Interface (UI) built with **React**, HTML, and CSS.
