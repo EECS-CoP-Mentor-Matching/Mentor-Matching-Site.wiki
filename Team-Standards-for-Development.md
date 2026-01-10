@@ -1,11 +1,8 @@
 <div align="center">
   <table width="100%" border="0">
     <tr>
-      <td align="left" width="50%">
-        <img src="YOUR_PROJECT_LOGO_URL" alt="Project Logo" width="150">
-      </td>
-      <td align="right" width="50%">
-        <img src="YOUR_SCHOOL_LOGO_URL" alt="School Logo" width="150">
+      <td align="center" width="50%">
+        <img src= "https://raw.githubusercontent.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/refs/heads/main/mentor-matching-site/public/logo192.png" alt="Project Logo" width="150">
       </td>
     </tr>
   </table>
