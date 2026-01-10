@@ -63,7 +63,7 @@ input what makes a good match, and alleviating many of the stressors inherent in
 ### 👔 For Mentors
 [Explain the mentor journey: Registration, Profile creation, and Matching.]
 <br>
-🎥 **[Watch Mentor Tutorial Video](YOUR_MENTOR_VIDEO_URL)**
+🎥 **[Watch Mentor Profile Setup Video](https://www.youtube.com/watch?v=HGbV7rzwoWU)**
 
 <a name="mentee-section"></a>
 ### 🎓 For Mentees
