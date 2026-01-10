@@ -16,4 +16,6 @@ Before you begin, ensure you have the following installed:
       ```git clone [https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site.git](https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site.git)```
   * **Navigate to the project subdirectory:**
       ```cd Mentor-Matching-Site/mentor-matching-site```
+  * **Install Dependencies**
+      ```npm install```
  
