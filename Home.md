@@ -11,16 +11,11 @@
 <div align="center">
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
-  
-  <a href="https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/blob/charles-branch/mentor-matching-site/Main%20Page.gif">
-    <button style="padding: 10px 20px; background-color: #2ea44f; color: white; border: none; border-radius: 6px; cursor: pointer;">
-      ▶ Watch Project Homepage Video
-    </button>
-  </a>
+
 </div>
 
 <hr>
-![Main Page](https://github.com/user-attachments/assets/fc8fa500-2932-4db8-afeb-4e52777de7d9)
+
 
 ### 📌 Navigation
 * [What is Mentor Match?](#what-is-mentor-match)
@@ -61,7 +56,9 @@ input what makes a good match, and alleviating many of the stressors inherent in
 
 <a name="how-does-it-work"></a>
 ## ⚙️ How does Mentor Match Work?
-
+  <p>
+  <img src="https://raw.githubusercontent.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/fe3a993a7a0d5f0e452d7435813c7d1b93328f22/mentor-matching-site/Main%20Page.gif" width="600">
+  </p>
 <a name="mentor-section"></a>
 ### 👔 For Mentors
 [Explain the mentor journey: Registration, Profile creation, and Matching.]
