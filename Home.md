@@ -44,9 +44,9 @@ input what makes a good match, and alleviating many of the stressors inherent in
 
 <a name="who-can-use-mentor-match"></a>
 ## 👥 Who can use Mentor Match?
-### * OSU Students
-### * OSU Faculty
-### * Industry professionals
+* **OSU Students**
+* **OSU Faculty**
+* **OSU Industry Partners**
 
 ---
 
