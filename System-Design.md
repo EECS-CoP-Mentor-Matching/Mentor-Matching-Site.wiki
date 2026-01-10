@@ -45,7 +45,7 @@ Data moves through the system in a structured lifecycle to maintain security and
 ---
 
 ## 5. Important Resources
-* **Full Design Document:** [Mentor Match Design Document  (1).pdf](https://github.com/user-attachments/files/24547008/Mentor.Match.Design.Document.1.pdf)
+* **Full Design Document:** [Mentor Match Design Document](https://github.com/user-attachments/files/24547008/Mentor.Match.Design.Document.1.pdf)
 
 * **Firebase Documentation:** [Firebase Auth & Firestore Guides](https://firebase.google.com/docs)
 * **Tech Stack Documentation:**
