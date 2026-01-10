@@ -53,8 +53,8 @@
 
 * **Workflow:** We utilize **Git Flow**.
   * `main`: Production-ready code.
-  * `develop`: Integration branch for features.
-  * `feature/[id]-title`: Individual task branches.
+  * `charles-branch`: Integration branch for features.
+  * local-clones:  Individual feature work.
 
 ---
 
