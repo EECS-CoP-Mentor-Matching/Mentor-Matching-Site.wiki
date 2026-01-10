@@ -9,7 +9,7 @@ The MentorMatch system is built on a **3-tier architecture** designed for scalab
 
 * **Frontend:** A web-based User Interface (UI) built with **React**, HTML, and CSS.
 * **Backend:** A **Node.js** server that handles the business logic and matching algorithm.
-* **Data Tier:** A secure database (hosted on Firebase****) and **Auth0** for identity management.
+* **Data Tier:** A secure database (hosted on [Firebase](https://en.wikipedia.org/wiki/Firebase)) and **Auth0** for identity management.
 
 
 
