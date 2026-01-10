@@ -17,9 +17,9 @@ The MentorMatch system follows a **3-tier architecture** designed for scalabilit
 ## 2. Main Components & Communication
 The system components communicate via standard web protocols to ensure a seamless user experience:
 
-* [cite_start]**Client-Server:** The React frontend communicates with the Node.js backend using **RESTful API calls** over HTTPS[cite: 583].
-* [cite_start]**Authentication Flow:** The system uses **Firebase Authentication** to manage user sign-ups and logins securely[cite: 529, 639]. This replaces the previous O-Auth/Auth0 implementation to unify the stack within the Firebase platform.
-* [cite_start]**Matching Engine:** A core backend module that processes user survey data to calculate compatibility scores based on identity and professional traits[cite: 535, 540, 541].
+* **Client-Server:** The React frontend communicates with the Node.js backend using **RESTful API calls** over HTTPS.
+* **Authentication Flow:** The system uses **Firebase Authentication** to manage user sign-ups and logins securely. This replaces the previous O-Auth/Auth0 implementation to unify the stack within the Firebase platform.
+* **Matching Engine:** A core backend module that processes user survey data to calculate compatibility scores based on identity and professional traits.
 
 ---
 
