@@ -7,7 +7,7 @@ The **MentorMatch** platform, developed for OSU’S EECS Community of Practice (
 
 ## 2. Core Features & Specifications
 * **Identity-Based Matching:** Uses an algorithm to compare user-defined traits like gender and race to return the best matches.
-* **Secure Authentication:** Integration of O-Auth requiring valid OSU login credentials for account creation.
+* **Secure Authentication:** Integration of **Firebase Authentication** requiring valid OSU login credentials for account creation.
 * **Mutual Consent:** Matches are made only when both the mentor and mentee agree to the pairing.
 * **User Profiles:**
     * **Mentees:** Can select preferences including professional associations and expertise areas.
