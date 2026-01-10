@@ -20,6 +20,7 @@
 </div>
 
 <hr>
+![Main Page](https://github.com/user-attachments/assets/fc8fa500-2932-4db8-afeb-4e52777de7d9)
 
 ### 📌 Navigation
 * [What is Mentor Match?](#what-is-mentor-match)
