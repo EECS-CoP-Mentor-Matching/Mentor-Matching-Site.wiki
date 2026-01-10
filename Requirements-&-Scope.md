@@ -1,18 +1,18 @@
 # Requirements & Scope: MentorMatch Project
 
 ## 1. Project Overview
-[cite_start]The **MentorMatch** platform, developed for OSU’S EECS Community of Practice (CoP), connects EECS students with mentors[cite: 13, 14]. [cite_start]The goal is to foster professional growth by matching participants based on shared identities and commonalities to overcome traditional relational hurdles[cite: 16, 17].
+The **MentorMatch** platform, developed for OSU’S EECS Community of Practice (CoP), connects EECS students with mentors.The goal is to foster professional growth by matching participants based on shared identities and commonalities to overcome traditional relational hurdles.
 
 ---
 
 ## 2. Core Features & Specifications
-* [cite_start]**Identity-Based Matching:** Uses an algorithm to compare user-defined traits like gender and race to return the best matches[cite: 18, 19].
-* [cite_start]**Secure Authentication:** Integration of O-Auth requiring valid OSU login credentials for account creation[cite: 237, 238].
-* [cite_start]**Mutual Consent:** Matches are made only when both the mentor and mentee agree to the pairing[cite: 254].
-* [cite_start]**Data Security:** The platform is built to protect against XSS, SQL Injections, and session handling vulnerabilities[cite: 241].
+* **Identity-Based Matching:** Uses an algorithm to compare user-defined traits like gender and race to return the best matches.
+* **Secure Authentication:** Integration of O-Auth requiring valid OSU login credentials for account creation.
+* **Mutual Consent:** Matches are made only when both the mentor and mentee agree to the pairing.
 * **User Profiles:**
-    * [cite_start]**Mentees:** Can select preferences including professional associations and expertise areas[cite: 209, 211, 213].
-    * [cite_start]**Mentors:** Can manage matched students and browse unassigned students to reach out[cite: 99, 101, 168].
+    * **Mentees:** Can select preferences including professional associations and expertise areas.
+    * **Mentors:** Can manage matched students and browse unassigned students to reach out.
+    * **Admins:** Can manage all users and user interaction.
 
 ---
 
