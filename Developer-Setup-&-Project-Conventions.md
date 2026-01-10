@@ -18,4 +18,8 @@ Before you begin, ensure you have the following installed:
       ```cd Mentor-Matching-Site/mentor-matching-site```
   * **Install Dependencies**
       ```npm install```
+
+**Running the Project**
+  **To run the project in bash type:**
+    ```npm start```
  
