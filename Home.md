@@ -12,7 +12,7 @@
   <h2>Project Overview & Goals</h2>
   <p><i>Connecting knowledge with ambition.</i></p>
   
-  <a href="https://www.youtube.com/watch?v=OoDtp2zc9cg">
+  <a href="https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/blob/charles-branch/mentor-matching-site/Main%20Page.gif">
     <button style="padding: 10px 20px; background-color: #2ea44f; color: white; border: none; border-radius: 6px; cursor: pointer;">
       ▶ Watch Project Homepage Video
     </button>
