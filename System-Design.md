@@ -35,10 +35,10 @@ Data moves through the system in a structured lifecycle to maintain security and
 ---
 
 ## 4. Key Design Assumptions & Constraints
-* [cite_start]**Unified Firebase Stack:** It is assumed that using **Firebase Authentication** alongside **Firestore** will simplify development by providing built-in security and stability features[cite: 587, 637].
-* [cite_start]**Privacy & Compliance:** The system is designed to be **FERPA-compliant**; no actual student data is used in the Alpha phase, and the use of Firebase as a cloud host aligns with reputable security standards[cite: 512, 668].
-* [cite_start]**Inherited Foundation:** The design maintains the core architecture inherited from previous teams while modernizing the authentication and messaging components[cite: 586, 661].
-* [cite_start]**Input Sanitization:** To protect the database from attacks (such as SQL injection), all user inputs must be strictly sanitized or parameterized[cite: 669, 670].
+* **Unified Firebase Stack:** It is assumed that using **Firebase Authentication** alongside **Firestore** will simplify development by providing built-in security and stability features.
+* **Privacy & Compliance:** The system is designed to be **FERPA-compliant**; no actual student data is used in the Alpha phase, and the use of Firebase as a cloud host aligns with reputable security standards.
+* **Inherited Foundation:** The design maintains the core architecture inherited from previous teams while modernizing the authentication and messaging components.
+* **Input Sanitization:** To protect the database from attacks (such as SQL injection), all user inputs must be strictly sanitized or parameterized.
 
 ---
 
