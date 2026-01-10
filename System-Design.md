@@ -7,6 +7,8 @@ This page provides the "Big Picture" of the MentorMatch system architecture, det
 ## 1. The Big Picture (System Architecture)
 The MentorMatch system follows a **3-tier architecture** designed for scalability and clear separation of concerns, leveraging the Google Firebase ecosystem.
 
+
+
 * **Frontend:** A web-based User Interface (UI) built with **React**, HTML, and CSS.
 * **Backend:** A **Node.js** server that handles the business logic and the matching algorithm.
 * **Data & Identity Tier:** Hosted on **Google Firebase**, utilizing **Firestore** for data storage and **Firebase Authentication** for identity management.
@@ -43,7 +45,8 @@ Data moves through the system in a structured lifecycle to maintain security and
 ---
 
 ## 5. Important Resources
-* **Full Design Document:** [Link to Mentor Match Design Document](https://docs.google.com/document/d/1F5l2taMzP45lyEDrLwtKlkHqZuMMIxAzpKpFHUM0zjQ/edit?tab=t.0)
+* **Full Design Document:** [Mentor Match Design Document  (1).pdf](https://github.com/user-attachments/files/24547008/Mentor.Match.Design.Document.1.pdf)
+
 * **Firebase Documentation:** [Firebase Auth & Firestore Guides](https://firebase.google.com/docs)
 * **Tech Stack Documentation:**
     * [React Docs](https://react.dev/)
