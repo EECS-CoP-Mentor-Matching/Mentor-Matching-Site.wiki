@@ -19,10 +19,10 @@ The **MentorMatch** platform, developed for OSU’S EECS Community of Practice (
 ## 3. Key User Stories
 | Role | User Story |
 | :--- | :--- |
-| **Mentee** | [cite_start]"As a mentee, I would like to review a list of mentors matched to me, check them individually for fit, and then choose that one"[cite: 94]. |
-| **Mentee** | [cite_start]"As a student, I would like the ability to deselect my current mentor and choose a different one"[cite: 95]. |
-| **Mentor** | [cite_start]"As a mentor, I would like to be able to see all of my matched students, including pending matches"[cite: 99]. |
-| **Mentor** | [cite_start]"As a mentor, I would like to view students who have not yet been matched and reach out to them"[cite: 101]. |
+| **Mentee** | "As a mentee, I would like to review a list of mentors matched to me, check them individually for fit, and then choose that one". |
+| **Mentee** | "As a student, I would like the ability to deselect my current mentor and choose a different one". |
+| **Mentor** | "As a mentor, I would like to be able to see all of my matched students, including pending matches". |
+| **Mentor** | "As a mentor, I would like to view students who have not yet been matched and reach out to them". |
 
 ---
 
