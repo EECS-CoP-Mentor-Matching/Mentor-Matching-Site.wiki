@@ -20,6 +20,6 @@ Before you begin, ensure you have the following installed:
       ```npm install```
 
 **Running the Project**
-  **To run the project in bash type:**
+  * **To run the project in bash type:**
     ```npm start```
  
