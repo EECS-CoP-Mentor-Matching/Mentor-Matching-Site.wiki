@@ -23,3 +23,38 @@ Before you begin, ensure you have the following installed:
   * **To run the project in bash type:**
     ```npm start```
  
+## 📁 2. Repository Structure
+To maintain a shared mental model, please follow this directory convention when adding new files:
+
+| Folder / File | Description |
+| :--- | :--- |
+| `src/components/` | Reusable UI elements (Navbar, Buttons, MentorCards). |
+| `src/pages/` | Primary view components (Home, Profile, MatchPage). |
+| `src/firebase/` | Configuration for Firestore and Firebase Auth initialization. |
+| `src/styles/` | Global CSS and component-specific style files. |
+| `public/` | Static assets like the site logo, favicon, and base HTML. |
+| `firebase.json` | Configuration for Firebase Hosting and security rules. |
+
+---
+
+## 🤝 3. Project Conventions
+
+### Version Control Workflow
+* **No Direct Pushes:** To avoid breaking the production build, never push directly to the `main` branch.
+* **Feature Branches:** Use descriptive names (e.g., `feature/matching-algorithm` or `fix/auth-redirect`).
+* **Pull Requests:** All changes must be reviewed via a PR before being merged.
+
+### Coding Standards
+* **React Patterns:** Use functional components and modern Hooks (`useState`, `useEffect`).
+* **Firebase Security:** Do not hardcode secret keys. Authentication and database rules are managed via the Firebase console and `firebase.json`.
+* **Naming Conventions:**
+    * **PascalCase** for React components (e.g., `MatchCard.js`).
+    * **camelCase** for functions, variables, and hooks.
+    * **kebab-case** for CSS class names.
+
+---
+
+## 🛠 4. Troubleshooting
+* **"Works on my machine" Fix:** If you experience dependency errors or version mismatches, run:
+  ```bash
+  rm -rf node_modules && npm install
