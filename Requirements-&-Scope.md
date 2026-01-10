@@ -47,5 +47,5 @@
 ---
 
 ## 7. Resources & Links
-* **[Requirements Document:](https://docs.google.com/document/d/1j6TG4arOsHkjIvyUhlcQrkGVz-LpGWBQ3qzzvjM82wo/edit?tab=t.0)** 
-* **[Mentor Match Website:](https://eecs-cop-mentor-matching-site.web.app/update-profile)**
+* **[Requirements Document](https://docs.google.com/document/d/1j6TG4arOsHkjIvyUhlcQrkGVz-LpGWBQ3qzzvjM82wo/edit?tab=t.0)** 
+* **[Mentor Match Website](https://eecs-cop-mentor-matching-site.web.app/update-profile)**
