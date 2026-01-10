@@ -33,5 +33,5 @@ The system follows a structured flow where users register, provide details, and 
 ---
 
 ## 5. Resources & Links
-* **[Requirements Document - (Team) (1).pdf](https://github.com/user-attachments/files/24547015/Requirements.Document.-.Team.1.pdf)** 
+* **[Requirements Document](https://github.com/user-attachments/files/24547015/Requirements.Document.-.Team.1.pdf)** 
 * **[Mentor Match Website](https://eecs-cop-mentor-matching-site.web.app/update-profile)**
