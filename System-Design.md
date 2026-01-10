@@ -29,6 +29,8 @@ The system components communicate via standard web protocols to ensure a seamles
 ## 3. Data Flow
 Data moves through the system in a structured lifecycle to maintain security and accuracy:
 
+<img width="917" height="236" alt="Website data flow" src="https://github.com/user-attachments/assets/77442a27-3cc1-467a-a89e-c2ae0d759864" />
+
 1.  **Ingestion:** Users provide profile data (demographics, expertise, interests) via weighted survey forms.
 2.  **Processing:** The system queries the **Firestore** database for potential matches and applies the matching algorithm.
 3.  **Output:** A list of potential mentors/mentees is returned to the user, ranked by a percentage compatibility score.
