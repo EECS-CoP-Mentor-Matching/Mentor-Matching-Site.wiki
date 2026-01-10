@@ -74,7 +74,7 @@ The journey for creating a Mentor profile is an easy process composed of the fol
 
 <a name="mentee-section"></a>
 ### 🎓 For Mentees
-The journey for creating a Mentor profile is an easy process composed of the following steps:
+The journey for creating a Mentee profile is an easy process composed of the following steps:
 *  Obtain an official OSU email address.
 *  Create a Mentor Profile Page here: [EECS Mentor Match Page](https://eecs-cop-mentor-matching-site.web.app/update-profile).
 *  Select Demographics you would like to use in the matching process.
