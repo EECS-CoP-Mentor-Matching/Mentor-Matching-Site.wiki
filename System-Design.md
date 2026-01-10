@@ -38,7 +38,7 @@ Data moves through the system in a structured lifecycle to maintain security and
 * **Unified Firebase Stack:** It is assumed that using **Firebase Authentication** alongside **Firestore** will simplify development by providing built-in security and stability features.
 * **Privacy & Compliance:** The system is designed to be **FERPA-compliant**; no actual student data is used in the Alpha phase, and the use of Firebase as a cloud host aligns with reputable security standards.
 * **Inherited Foundation:** The design maintains the core architecture inherited from previous teams while modernizing the authentication and messaging components.
-* **Input Sanitization:** To protect the database from attacks (such as SQL injection), all user inputs must be strictly sanitized or parameterized.
+* **Input Sanitization:** To protect the database from attacks, all user inputs must be strictly sanitized or parameterized and Firebase Authentication will be used to ensure only valid student emails owned by students and OSU authorized personell are used.
 
 ---
 
