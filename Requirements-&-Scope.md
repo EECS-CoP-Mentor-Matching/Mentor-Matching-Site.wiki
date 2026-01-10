@@ -28,24 +28,10 @@ The **MentorMatch** platform, developed for OSU’S EECS Community of Practice (
 
 ## 4. System Flow
 
-[cite_start]The system follows a structured flow where users register, provide details, and are then queried against the database to generate match lists[cite: 172, 174, 182].
+The system follows a structured flow where users register, provide details, and are then queried against the database to generate match lists.
 
 ---
 
-## 5. Metrics & Standards
-* [cite_start]**UX Maturity:** Currently evaluated at "Stage 3: Emergent," with a goal of streamlining navigation and ensuring UI consistency[cite: 71, 72].
-* [cite_start]**Engagement:** The home page is designed to include testimonials to encourage registration[cite: 202].
-* [cite_start]**Responsiveness:** Stretch goals include a mobile and embedded design for broader accessibility[cite: 50].
-
----
-
-## 6. Project Risks
-* [cite_start]**FERPA Compliance:** Handling sensitive student personal information requires strict adherence to legal regulations[cite: 85, 86, 260].
-* [cite_start]**Security Infrastructure:** The project must be officially onboarded by OSU’s governing body before using real student data[cite: 261, 275].
-* [cite_start]**Technical Debt:** The inherited codebase required significant updates as it did not work "out of the box"[cite: 265].
-
----
-
-## 7. Resources & Links
+## 5. Resources & Links
 * **[Requirements Document](https://docs.google.com/document/d/1j6TG4arOsHkjIvyUhlcQrkGVz-LpGWBQ3qzzvjM82wo/edit?tab=t.0)** 
 * **[Mentor Match Website](https://eecs-cop-mentor-matching-site.web.app/update-profile)**
