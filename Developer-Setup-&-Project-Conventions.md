@@ -31,7 +31,7 @@ To maintain a shared mental model, please follow this directory convention when 
 | `src/app/nav` | Reusable UI elements (Side Navbar, Top Navbar). |
 | `src/app/` | Primary view components (Home, Mentee Portal, Mentor Portal, Match Profile, Admin Portal). |
 | `src/firebaseConfig` | Configuration for Firestore and Firebase Auth initialization. |
-| `src/app/App.css` | Global CSS (component specific css files are stored with their .tsx file |
+| `src/app/App.css` | Global CSS (component specific css files are stored with their .tsx file) |
 | `public/` | Static assets like the site logo, favicon, and base HTML. |
 | `firebase.json` | Configuration for Firebase Hosting and security rules. |
 
