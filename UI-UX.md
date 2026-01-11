@@ -50,12 +50,10 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
   <img width="1620" alt="Messaging System" src="https://github.com/user-attachments/assets/2d6f4f04-9492-45be-9ce1-e83878428144" />
 </div>
 
----
-
 ### UI/UX Standards
 All screenshots above reflect our current design goals for **Usability**, focusing on clean navigation and a responsive React-based interface.
 
-</br>
+
 ---
 
 # 📦 Component Library
