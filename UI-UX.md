@@ -53,7 +53,7 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
 ---
 
 ### UI/UX Standards
-All screenshots above reflect our current design goals for **Usability Stage 3 (Emergent)**, focusing on clean navigation and a responsive React-based interface.
+All screenshots above reflect our current design goals for **Usability**, focusing on clean navigation and a responsive React-based interface.
 
 
 # Component Library
