@@ -28,10 +28,10 @@ To maintain a shared mental model, please follow this directory convention when 
 
 | Folder / File | Description |
 | :--- | :--- |
-| `src/components/` | Reusable UI elements (Navbar, Buttons, MentorCards). |
-| `src/pages/` | Primary view components (Home, Profile, MatchPage). |
-| `src/firebase/` | Configuration for Firestore and Firebase Auth initialization. |
-| `src/styles/` | Global CSS and component-specific style files. |
+| `src/app/nav` | Reusable UI elements (Navbar, Buttons, MentorCards). |
+| `src/app/` | Primary view components (Home, Profile, MatchPage). |
+| `src/firebaseConfig` | Configuration for Firestore and Firebase Auth initialization. |
+| `src/app/App.css` | Global CSS and component-specific style files. |
 | `public/` | Static assets like the site logo, favicon, and base HTML. |
 | `firebase.json` | Configuration for Firebase Hosting and security rules. |
 
