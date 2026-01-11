@@ -50,7 +50,7 @@ To maintain a shared mental model, please follow this directory convention when 
 * **Naming Conventions:**
     * **PascalCase** for React components (e.g., `MatchCard.js`).
     * **camelCase** for functions, variables, and hooks.
-    * **PascalCase** for CSS class names.
+    * **kabab-case** for CSS class names.
 
 ---
 
