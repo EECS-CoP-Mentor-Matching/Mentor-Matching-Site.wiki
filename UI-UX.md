@@ -5,8 +5,10 @@
 
 <div align="center">
 
+<a style="padding: 20px;">
 ## **Home page**
 <img width="730" height="1369" alt="image" src="https://github.com/user-attachments/assets/de50a7e5-ada8-4afc-b1d7-adbe1d59d535" />
+</a>
 
 ## **Login**
 <img width="757" height="1320" alt="image" src="https://github.com/user-attachments/assets/cfd09f04-3c4b-4059-a97c-6ad5b304d01f" />
