@@ -55,6 +55,13 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
 ### UI/UX Standards
 All screenshots above reflect our current design goals for **Usability**, focusing on clean navigation and a responsive React-based interface.
 
+</br>
+---
 
-# Component Library
-# Accessibility Checklist
+# 📦 Component Library
+*Placeholder for the reusable UI component documentation (Buttons, Modals, Forms).*
+
+---
+
+# ♿ Accessibility Checklist
+*Placeholder for accessibility checklist.*
