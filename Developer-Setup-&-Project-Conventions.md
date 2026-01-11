@@ -28,7 +28,7 @@ To maintain a shared mental model, please follow this directory convention when 
 
 | Folder / File | Description |
 | :--- | :--- |
-| `src/app/nav` | Reusable UI elements (Navbar, Buttons, MentorCards). |
+| `src/app/nav` | Reusable UI elements (Side Navbar, Top Navbar). |
 | `src/app/` | Primary view components (Home, Profile, MatchPage). |
 | `src/firebaseConfig` | Configuration for Firestore and Firebase Auth initialization. |
 | `src/app/App.css` | Global CSS and component-specific style files. |
