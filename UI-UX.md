@@ -5,7 +5,8 @@
 <img width="730" height="1369" alt="image" src="https://github.com/user-attachments/assets/de50a7e5-ada8-4afc-b1d7-adbe1d59d535" />
 
  * **Login**
-<img width="1058" height="944" alt="image" src="https://github.com/user-attachments/assets/5ed7e6bc-9e6d-4a86-b477-5cefc7c080f0" />
+<img width="1174" height="851" alt="image" src="https://github.com/user-attachments/assets/818a777f-3906-4f21-87ad-879a2341e513" />
+
 
  * **Profile Setup**
 <img width="808" height="1236" alt="image" src="https://github.com/user-attachments/assets/c9af80d5-61d1-4297-ba40-f5d5217faf46" />
@@ -17,7 +18,7 @@
 <img width="1033" height="968" alt="image" src="https://github.com/user-attachments/assets/d4aa9c6e-2c64-46a0-9331-60a47b265c70" />
 
  * **Messaging Platform**
-<img width="1620" height="617" alt="image" src="https://github.com/user-attachments/assets/2d6f4f04-9492-45be-9ce1-e83878428144" />
+<img width="1620"  alt="image" src="https://github.com/user-attachments/assets/2d6f4f04-9492-45be-9ce1-e83878428144" />
 
 # Component Library
 # Accessibility Checklist
