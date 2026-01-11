@@ -2,7 +2,7 @@
 
 ## **Here is an overview of our website layout:**
 <img width="2084" alt="image" src="https://github.com/user-attachments/assets/1db10cc8-a351-48a3-b6a7-8c80e36d675f" />
-
+<a align="center;">
 ## **Home page**
 <img width="730" height="1369" alt="image" src="https://github.com/user-attachments/assets/de50a7e5-ada8-4afc-b1d7-adbe1d59d535" />
 
@@ -20,6 +20,6 @@
 
 ## **Messaging Platform**
 <img width="1620"  alt="image" src="https://github.com/user-attachments/assets/2d6f4f04-9492-45be-9ce1-e83878428144" />
-
+</a>
 # Component Library
 # Accessibility Checklist
