@@ -82,6 +82,7 @@ The journey for creating a Mentee profile is an easy process composed of the fol
 *  Select Your Educational Experience that you would like to showcase in the matching process.
 *  Review and contact the mentor that fits the profile you are looking for.
 *  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentor of your choosing. 
+🎥 **[Watch Mentee Account Setup Video](https://us04web.zoom.us/clips/share/uOEigAUFSmq0iJ3KDdY0IA)**
 
 🎥 **[Watch Mentee Profile Setup Video](https://www.youtube.com/watch?v=2ce9GaTuygM)**
 
