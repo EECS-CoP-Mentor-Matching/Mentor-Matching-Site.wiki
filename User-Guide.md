@@ -17,12 +17,13 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 ### Settings
 #### Add Survey Question
 * The Settings section allows you to edit and test the survey questions.  You can create a new survey question and its related options at the top of the section.  Note that you can tailor the question prompt for mentees and mentors individually.
-<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/75d181c7-4f7c-48ae-97c7-4734664b439a" />
+<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/75d181c7-4f7c-48ae-97c7-4734664b439a" />  
 
 #### Preview Survey Form
 
 * You can then view a preview of the survey questions form down below.  This form will update with any newly added questions and their options.
-<img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />
+<img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />  
+
 
 ### User Feedback
 * (Placeholder)
@@ -30,16 +31,16 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 
 ### Testing
 * This section will allow you to test the matching system between mentors and mentees. As changes to the algorithm roll out, you can use this section to quickly create test user accounts and run matching scenarios.
-<img width="1780" height="1011" alt="image" src="https://github.com/user-attachments/assets/0e4dcba1-eef4-410d-84ff-f6e111ba0802" />
+<img width="1780" height="1011" alt="image" src="https://github.com/user-attachments/assets/0e4dcba1-eef4-410d-84ff-f6e111ba0802" />  
 
 #### Match Database Test Suite
 * This allows you to view and debug information related to the storage of matches in our database.  Test entries will be added to the database, designated by having their name start with "test-".
 
-<img width="1831" height="1131" alt="image" src="https://github.com/user-attachments/assets/3c07bcb3-d7b7-46cb-ad03-6461f671d8ac" />
+<img width="1831" height="1131" alt="image" src="https://github.com/user-attachments/assets/3c07bcb3-d7b7-46cb-ad03-6461f671d8ac" />  
 
 #### Matching Algorithm Test Suite
 * This allows you to test and debug the actual matching algorithm itself.  It will allow you to view predicted matches and their associated match scores based on the current algorithm.  By doing so, the algorithm can easily be tested here before changes move to production.
 
-<img width="1831" height="1355" alt="image" src="https://github.com/user-attachments/assets/34ffaa72-a993-4065-96b0-e5cd4f4c0ce4" />
+<img width="1831" height="1355" alt="image" src="https://github.com/user-attachments/assets/34ffaa72-a993-4065-96b0-e5cd4f4c0ce4" />  
 
  
