@@ -1,3 +1,5 @@
+
+***
 ## User Guide
  user guide and walkthrough
 ### Mentee Portal (Placeholder)
@@ -6,16 +8,16 @@
 Upon logging in to an admin account, you should see the dashboard with a navigation bar along the top (Manage Users, View Reports, Settings, User Feedback and Testing) as well as a list of all current users.  Clicking on any of the users will allow you to edit their profile.
 <img width="1545" height="844" alt="image" src="https://github.com/user-attachments/assets/3c984cf8-a39a-4b79-bacb-8e6df54edb35" />
 #### Manage Users
-By clicking on any of the users, you will be brought to a form for viewing or editing their profile. To avoid accidental changes, the fields are locked until you click on the Edit Profile button on the bottom, which will then toggle into a Save Profile button to finalize your changes.
+* By clicking on any of the users, you will be brought to a form for viewing or editing their profile. To avoid accidental changes, the fields are locked until you click on the Edit Profile button on the bottom, which will then toggle into a Save Profile button to finalize your changes.
 <img width="1144" height="1880" alt="image" src="https://github.com/user-attachments/assets/7f38f95e-0fd2-4725-b272-1d495f084fb3" />
 
 #### View Reports
 (Placeholder)
 
 #### Settings
-The Settings section allows you to edit and test the survey questions.  You can create a new survey question and its related options at the top of the section.  Note that you can tailor the question prompt for mentees and mentors individually.
-<img width="1780" height="1030" alt="image" src="https://github.com/user-attachments/assets/619fbb19-eb08-4ac2-bbbf-47470bdd7c3f" />
-You can then view a preview of the survey questions form down below.  This form will update with any newly added questions and their options.
-<img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />
+* The Settings section allows you to edit and test the survey questions.  You can create a new survey question and its related options at the top of the section.  Note that you can tailor the question prompt for mentees and mentors individually.
+<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/75d181c7-4f7c-48ae-97c7-4734664b439a" />
 
+* You can then view a preview of the survey questions form down below.  This form will update with any newly added questions and their options.
+<img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />
 
