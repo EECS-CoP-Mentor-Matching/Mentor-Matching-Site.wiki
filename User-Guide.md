@@ -9,5 +9,4 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 By clicking on any of the users, you will be brought to a form for viewing or editing their profile:
 <img width="1144" height="1880" alt="image" src="https://github.com/user-attachments/assets/7f38f95e-0fd2-4725-b272-1d495f084fb3" />
 To avoid accidental changes, the fields are locked until you click on the Edit Profile button on the bottom, which will then toggle into a Save Profile button to finalize your changes.
-<img width="695" height="402" alt="image" src="https://github.com/user-attachments/assets/7d3687e1-8775-4d42-ad8a-ab0292a997bf" />
 
