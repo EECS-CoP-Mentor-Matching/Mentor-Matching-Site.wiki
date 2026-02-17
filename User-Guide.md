@@ -25,3 +25,6 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 * (Placeholder)
 <img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/4a244ad1-841a-4c70-83c3-90a3b6a4b0f6" />
 
+#### Testing
+* This section will allow you to test the matching system between mentors and mentees. As changes to the algorithm roll out, you can use this section to quickly create test user accounts and run matching scenarios.
+<img width="1780" height="1011" alt="image" src="https://github.com/user-attachments/assets/0e4dcba1-eef4-410d-84ff-f6e111ba0802" />
