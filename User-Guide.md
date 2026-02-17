@@ -32,4 +32,9 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 * Match Database Test Suite: This allows you to view and debug information related to the storage of matches in our database.  Test entries will be added to the database, designated by having their name start with "test-".
 
 <img width="1831" height="1131" alt="image" src="https://github.com/user-attachments/assets/3c07bcb3-d7b7-46cb-ad03-6461f671d8ac" />
+
+* Matching Algorithm Test Suite: This allows you to test and debug the actual matching algorithm itself.  It will allow you to view predicted matches and their associated match scores based on the current algorithm.  By doing so, the algorithm can easily be tested here before changes move to production.
+
+<img width="1831" height="1355" alt="image" src="https://github.com/user-attachments/assets/34ffaa72-a993-4065-96b0-e5cd4f4c0ce4" />
+
  
