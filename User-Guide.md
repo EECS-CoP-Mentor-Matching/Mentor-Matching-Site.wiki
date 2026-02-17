@@ -28,3 +28,8 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 #### Testing
 * This section will allow you to test the matching system between mentors and mentees. As changes to the algorithm roll out, you can use this section to quickly create test user accounts and run matching scenarios.
 <img width="1780" height="1011" alt="image" src="https://github.com/user-attachments/assets/0e4dcba1-eef4-410d-84ff-f6e111ba0802" />
+
+* Match Database Test Suite: This allows you to view and debug information related to the storage of matches in our database.  Test entries will be added to the database, designated by having their name start with "test-".
+
+<img width="1831" height="1131" alt="image" src="https://github.com/user-attachments/assets/3c07bcb3-d7b7-46cb-ad03-6461f671d8ac" />
+ 
