@@ -21,3 +21,7 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 * You can then view a preview of the survey questions form down below.  This form will update with any newly added questions and their options.
 <img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />
 
+#### User Feedback
+* (Placeholder)
+<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/4a244ad1-841a-4c70-83c3-90a3b6a4b0f6" />
+
