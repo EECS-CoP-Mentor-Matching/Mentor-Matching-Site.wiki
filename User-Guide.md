@@ -17,6 +17,10 @@ Mentees may navigate to the Find Matches Tab to query for other mentors using th
 ## Mentor Portal (Placeholder)
 Just like the mentee portal shown above, the mentor portal prompts the user to create a "new profile" and view active profiles.
 
+Mentors may access pending messages from mentees in the "Pending Requests" Tab.
+<img width="1920" height="925" alt="image" src="https://github.com/user-attachments/assets/402ac345-9632-46da-852b-7e573837c46d" />
+
+
 ## Admin Portal
 Upon logging in to an admin account, you should see the dashboard with a navigation bar along the top (Manage Users, View Reports, Settings, User Feedback and Testing) as well as a list of all current users.  Clicking on any of the users will allow you to edit their profile.
 <img width="1545" height="844" alt="image" src="https://github.com/user-attachments/assets/3c984cf8-a39a-4b79-bacb-8e6df54edb35" />
