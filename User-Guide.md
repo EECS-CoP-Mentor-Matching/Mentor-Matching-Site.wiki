@@ -10,6 +10,10 @@ Upon logging in to a mentee account, you are prompted to create a "new profile."
 <img width="1902" height="1121" alt="image" src="https://github.com/user-attachments/assets/b2b33e2a-61c3-43c8-8522-ba8a06aee946" />
 
 
+Mentees may navigate to the Find Matches Tab to query for other mentors using the matching algorithm (in progress).
+<img width="1920" height="925" alt="image" src="https://github.com/user-attachments/assets/223e16f2-b806-4b21-858c-3be07d15457c" />
+
+
 ## Mentor Portal (Placeholder)
 Just like the mentee portal shown above, the mentor portal prompts the user to create a "new profile" and view active profiles.
 
