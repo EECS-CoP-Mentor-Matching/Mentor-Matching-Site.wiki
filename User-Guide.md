@@ -3,7 +3,7 @@
 # User Guide
  user guide and walkthrough
 
-## Mentee Portal (Placeholder)
+## Mentee Portal
 Upon logging in to a mentee account, you are prompted to create a "new profile." Users may view active profiles in the "Active Profiles" Tab.
 <img width="1902" height="1988" alt="Screenshot 2026-02-17 at 22-24-01 OSU&#39;s Mentor Match" src="https://github.com/user-attachments/assets/963a2613-e3ff-4586-aa17-afa7a0b940a5" />
 
@@ -14,7 +14,7 @@ Mentees may navigate to the Find Matches Tab to query for other mentors using th
 <img width="1920" height="925" alt="image" src="https://github.com/user-attachments/assets/223e16f2-b806-4b21-858c-3be07d15457c" />
 
 
-## Mentor Portal (Placeholder)
+## Mentor Portal
 Just like the mentee portal shown above, the mentor portal prompts the user to create a "new profile" and view active profiles.
 
 Mentors may access pending messages from mentees in the "Pending Requests" Tab.
