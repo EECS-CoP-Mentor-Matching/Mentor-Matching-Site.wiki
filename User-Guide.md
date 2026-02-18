@@ -4,9 +4,14 @@
  user guide and walkthrough
 
 ## Mentee Portal (Placeholder)
+Upon logging in to a mentee account, you are prompted to create a "new profile." Users may view active profiles in the "Active Profiles" Tab.
 <img width="1902" height="1988" alt="Screenshot 2026-02-17 at 22-24-01 OSU&#39;s Mentor Match" src="https://github.com/user-attachments/assets/963a2613-e3ff-4586-aa17-afa7a0b940a5" />
 
+<img width="1902" height="1121" alt="image" src="https://github.com/user-attachments/assets/b2b33e2a-61c3-43c8-8522-ba8a06aee946" />
+
+
 ## Mentor Portal (Placeholder)
+Just like the mentee portal shown above, the mentor portal prompts the user to create a "new profile" and view active profiles.
 
 ## Admin Portal
 Upon logging in to an admin account, you should see the dashboard with a navigation bar along the top (Manage Users, View Reports, Settings, User Feedback and Testing) as well as a list of all current users.  Clicking on any of the users will allow you to edit their profile.
