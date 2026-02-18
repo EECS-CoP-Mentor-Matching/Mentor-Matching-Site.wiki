@@ -3,6 +3,7 @@
 # User Guide
  user guide and walkthrough
 ## Mentee Portal (Placeholder)
+<img width="1902" height="1988" alt="Screenshot 2026-02-17 at 22-24-01 OSU&#39;s Mentor Match" src="https://github.com/user-attachments/assets/963a2613-e3ff-4586-aa17-afa7a0b940a5" />
 ## Mentor Portal (Placeholder)
 ## Admin Portal
 Upon logging in to an admin account, you should see the dashboard with a navigation bar along the top (Manage Users, View Reports, Settings, User Feedback and Testing) as well as a list of all current users.  Clicking on any of the users will allow you to edit their profile.
