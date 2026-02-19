@@ -1,7 +1,6 @@
 
 ***
-# User Guide
- user guide and walkthrough
+# User Guide and Walkthrough
 
 ## Mentee Portal
 Upon logging in to a mentee account, you are prompted to create a "new profile." Users may view active profiles in the "Active Profiles" Tab.
