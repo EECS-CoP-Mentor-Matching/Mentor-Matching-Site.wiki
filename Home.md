@@ -16,7 +16,9 @@
 
 <hr>
 
-### For up-to-date information on Mentor Match services, visit the [User Guide](https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/wiki/User-Guide)
+## For up-to-date information on Mentor Match services, visit the [User Guide](https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/wiki/User-Guide)
+
+---
 
 ### 📌 Navigation
 * [What is Mentor Match?](#what-is-mentor-match)
