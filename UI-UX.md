@@ -17,7 +17,6 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
   <p>Secure portal entry using Firebase Authentication.</p>
   <img width="757" alt="Login Page" src="
   <img width="524" height="816" alt="image" src="https://github.com/user-attachments/assets/265abdb5-be07-459c-8cae-dc7cf377ba3e" />
-
 </div>
 
 ---
