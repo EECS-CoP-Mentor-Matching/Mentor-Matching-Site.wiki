@@ -7,11 +7,14 @@ Upon logging in to a mentee account, you are prompted to create a "new profile."
 <p align="center">
 <img width="503" height="895" alt="Create Mentee Portal" src="https://github.com/user-attachments/assets/bfc5413a-2013-4ab2-a4de-2365ffe8277e" />
 </p>
-<img width="1902" height="1121" align="center" alt="image" src="https://github.com/user-attachments/assets/b2b33e2a-61c3-43c8-8522-ba8a06aee946" />
+<p align="center">
+<img width="599" height="764" alt="Active mentee profiles" src="https://github.com/user-attachments/assets/b10ce71b-e818-4559-a8c1-3b159dc4b59d" />
+</p>
 
 
-Mentees may navigate to the Find Matches Tab to query for other mentors using the matching algorithm (in progress).
-<img width="1920" height="925" alt="image" src="https://github.com/user-attachments/assets/223e16f2-b806-4b21-858c-3be07d15457c" />
+Mentees may navigate to the Find Matches Tab to query for other mentors using the matching algorithm.
+
+<img width="973" height="886" alt="Find Mentors" src="https://github.com/user-attachments/assets/2f7efa75-2e94-4322-b10c-9f268551ddbc" />
 
 
 ## Mentor Portal
