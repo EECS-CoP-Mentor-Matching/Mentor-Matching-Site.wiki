@@ -21,7 +21,8 @@ Mentees may navigate to the Find Matches Tab to query for other mentors using th
 Just like the mentee portal shown above, the mentor portal prompts the user to create a "new profile" and view active profiles.
 
 Mentors may access pending messages from mentees in the "Pending Requests" Tab.
-<img width="1920" height="925" alt="image" src="https://github.com/user-attachments/assets/402ac345-9632-46da-852b-7e573837c46d" />
+
+<img width="1222" height="888" alt="Pending Requests" src="https://github.com/user-attachments/assets/d999cb4b-9d2d-4eef-81a0-7fa7b773b1f5" />
 
 
 ## Admin Portal
