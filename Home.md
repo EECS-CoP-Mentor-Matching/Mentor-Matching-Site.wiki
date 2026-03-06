@@ -89,8 +89,6 @@ The journey for creating a Mentee profile is an easy process composed of the fol
 *  Review and contact the mentor that fits the profile you are looking for.
 *  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentor of your choosing. 
 
-🎥 **[Watch Mentee Account Setup Video](https://www.youtube.com/watch?v=n_XUDgkEyvk)**
-
 🎥 **[Watch Mentee Profile Setup Video](https://github.com/user-attachments/assets/403cf0ff-de13-4910-8c0c-dd36e85f9432)**
 
 
