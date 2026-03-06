@@ -7,7 +7,7 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
 <div align="center" style="padding-bottom: 60px;">
   <h1><strong>1. Home Page</strong></h1>
   <p>The landing page introducing the Community of Practice and the benefits of matching.</p>
-  <img width="730" alt="Home Page" src="https://github.com/user-attachments/assets/de50a7e5-ada8-4afc-b1d7-adbe1d59d535" />
+  <img width="776" height="833" alt="image" src="https://github.com/user-attachments/assets/cb4d8ce0-c8ea-4dd2-9b49-c6c0620b7ac4" />
 </div>
 
 ---
