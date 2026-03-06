@@ -90,5 +90,7 @@ The journey for creating a Mentee profile is an easy process composed of the fol
 
 🎥 **[Watch Mentee Account Setup Video](https://www.youtube.com/watch?v=n_XUDgkEyvk)**
 
-🎥 **[Watch Mentee Profile Setup Video](https://www.youtube.com/watch?v=2ce9GaTuygM)**
+🎥 **[Watch Mentee Profile Setup Video](https://github.com/user-attachments/assets/403cf0ff-de13-4910-8c0c-dd36e85f9432)**
+
+
 
