@@ -77,7 +77,9 @@ The journey for creating a Mentor profile is an easy process composed of the fol
 ** Career & Technical Interests
 ** Life Experiences
 ** Language Compatibility
-*  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentee(s) of your choosing. 
+*  Create your profile and check your Pending Requestst tab for future Mentees.
+*  Once your match is completed by you your mentee will show up under the My Mentees tab
+*  Message your mentee with important updates and check your messages in the Messages tab
 
 🎥 **[Watch Mentor Profile Setup Video](https://github.com/user-attachments/assets/5988a655-3238-432d-9bc3-d83402f2907c)**
 
