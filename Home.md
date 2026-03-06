@@ -59,8 +59,8 @@ input what makes a good match, and alleviating many of the stressors inherent in
 
 <a name="how-does-it-work"></a>
 ## ⚙️ How does Mentor Match Work?
- 
-![Home Page](https://github.com/user-attachments/assets/35872c3e-e038-4011-a9a3-418e2b5d0bb9)
+
+<img src="https://github.com/user-attachments/assets/35872c3e-e038-4011-a9a3-418e2b5d0bb9" width="800" />
 
   
 <a name="mentor-section"></a>
