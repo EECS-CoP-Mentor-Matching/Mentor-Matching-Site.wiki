@@ -4,7 +4,7 @@
 
 ## Mentee Portal
 Upon logging in to a mentee account, you are prompted to create a "new profile." Users may select their technical and career interests, fill out demographic and language info, and weight questions based on the criteria that matter most to their mentorship experience. Users may view active profiles in the "Active Profiles" Tab.
-<img width="1902" height="1988" alt="Screenshot 2026-02-17 at 22-24-01 OSU&#39;s Mentor Match" src="https://github.com/user-attachments/assets/963a2613-e3ff-4586-aa17-afa7a0b940a5" />
+<img width="503" height="895" alt="Create Mentee Portal" src="https://github.com/user-attachments/assets/bfc5413a-2013-4ab2-a4de-2365ffe8277e" />
 
 <img width="1902" height="1121" alt="image" src="https://github.com/user-attachments/assets/b2b33e2a-61c3-43c8-8522-ba8a06aee946" />
 
