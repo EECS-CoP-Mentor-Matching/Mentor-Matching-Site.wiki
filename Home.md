@@ -67,10 +67,11 @@ input what makes a good match, and alleviating many of the stressors inherent in
 <a name="mentor-section"></a>
 ### 👔 For Mentors
 The journey for creating a Mentor profile is an easy process composed of the following steps:
-*  Use your osu email or get another external email approved through a Mentor Match Admin
+*  Use your osu email or get another external email approved through a Mentor Match Admin.
 *  Create a Mentor Profile Page here: [EECS Mentor Match Page](https://eecs-cop-mentor-matching-site.web.app/mentor-portal).
 *  Select the Career and Technical Experience you would like to use on this mentoring profile.
 *  Select the Life Experiences you would like to share.
+*  Select your preferred language(s)
 *  Name this mentor profile for your reference, and give mentees a blurb about why you mentor.  Add your years and areas of expertise.
 *  Select how many mentees you would like to mentor
 *  Select how you would like the matching algorithm to weigh the three areas:
@@ -87,13 +88,21 @@ The journey for creating a Mentor profile is an easy process composed of the fol
 <a name="mentee-section"></a>
 ### 🎓 For Mentees
 The journey for creating a Mentee profile is an easy process composed of the following steps:
-*  Obtain an official OSU email address.
-*  Create a Mentor Profile Page here: [EECS Mentor Match Page](https://eecs-cop-mentor-matching-site.web.app/update-profile).
-*  Select Demographics you would like to use in the matching process.
-*  Select Skills and Interests you would like to use in the matching process.
-*  Select Your Educational Experience that you would like to showcase in the matching process.
-*  Review and contact the mentor that fits the profile you are looking for.
-*  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentor of your choosing. 
+*  Use your osu email or get another external email approved through a Mentor Match Admin.
+*  Create a Mentee Profile Page here: [EECS Mentor Match Page](https://eecs-cop-mentor-matching-site.web.app/mentee-portal).
+*  Select the Career and Technical Experience you would like to use on this mentoring profile.
+*  Select the Life Experiences you would like to share.
+*  Select your preferred language(s)
+*  Name this profile for your reference, Add your Elevator Pitch of what makes you the best mentee pick.
+*  Select your mentorship goal
+*  Select how you would like the matching algorithm to weigh the three areas:
+**  Career & Technical Interests
+**  Life Experiences
+**  Language Compatibility
+*  Create your profile
+*  Go to your Find Matches tab and check for mentors you would like to connect with
+*  Mentor who agree to your match request will show up in your My Mentors tab.
+*  Use the Messages tab to check for incoming messages or to send a new message to your mentor.
 
 🎥 **[Watch Mentee Profile Setup Video](https://github.com/user-attachments/assets/403cf0ff-de13-4910-8c0c-dd36e85f9432)**
 
