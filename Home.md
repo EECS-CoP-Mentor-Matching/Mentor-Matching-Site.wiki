@@ -60,7 +60,8 @@ input what makes a good match, and alleviating many of the stressors inherent in
 <a name="how-does-it-work"></a>
 ## ⚙️ How does Mentor Match Work?
  
-  <img src="https://raw.githubusercontent.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/fe3a993a7a0d5f0e452d7435813c7d1b93328f22/mentor-matching-site/Main%20Page.gif" width="600">
+
+https://github.com/user-attachments/assets/7c667a1e-2b5e-4116-a541-721fbfe69ca6
   
 <a name="mentor-section"></a>
 ### 👔 For Mentors
