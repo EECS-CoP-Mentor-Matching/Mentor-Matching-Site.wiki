@@ -7,7 +7,7 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
 <div align="center" style="padding-bottom: 60px;">
   <h1><strong>1. Home Page</strong></h1>
   <p>The landing page introducing the Community of Practice and the benefits of matching.</p>
-  <img width="776" height="833" alt="image" src="https://github.com/user-attachments/assets/cb4d8ce0-c8ea-4dd2-9b49-c6c0620b7ac4" />
+  <img width="655" height="844" alt="image" src="https://github.com/user-attachments/assets/561abe08-64e4-47e9-bb6f-7d0961be4a8f" />
 </div>
 
 ---
@@ -16,7 +16,7 @@ Below is a visual guide to the MentorMatch user interface and the flow of the ap
   <h1><strong>2. Login</strong></h1>
   <p>Secure portal entry using Firebase Authentication.</p>
   <img width="757" alt="Login Page" src="
-  <img width="776" height="833" alt="image" src="https://github.com/user-attachments/assets/1bf9585b-f22f-4a61-9217-de7373b235a4" />
+  <img width="776" height="833" alt="image" src="https://github.com/user-attachments/assets/cb4d8ce0-c8ea-4dd2-9b49-c6c0620b7ac4" />
 
 </div>
 
