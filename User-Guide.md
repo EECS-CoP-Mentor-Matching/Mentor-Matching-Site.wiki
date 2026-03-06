@@ -24,6 +24,10 @@ Mentors may access pending messages from mentees in the "Pending Requests" Tab.
 
 <img width="1222" height="888" alt="Pending Requests" src="https://github.com/user-attachments/assets/d999cb4b-9d2d-4eef-81a0-7fa7b773b1f5" />
 
+Once the mentor accepts the match, the mentee match card will show up in the mentor's My Mentees tab:
+
+<img width="940" height="815" alt="My Mentees" src="https://github.com/user-attachments/assets/ce426b55-19b3-4354-95bf-199bfa8a08b9" />
+Either Mentee or mentor can choose to end the mentorship relationship.  Ending the relationship will populate an automated message to the other user.
 
 ## Admin Portal
 Upon logging in to an admin account, you should see the dashboard with a navigation bar along the top (Manage Users, View Reports, Settings, User Feedback and Testing) as well as a list of all current users.  Clicking on any of the users will allow you to edit their profile.
