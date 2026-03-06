@@ -1,16 +1,25 @@
+# Decision Log
 
-***
-### Decision Log
-***
+This page tracks key decisions made by the EECS Mentor Match team during Winter Term 2026 related to the design and functionality of the website.
 
-* Should profiles be temporarily stored after deletion? (Charles Simmons, 01/16/2026)
-> Option A:
+---
 
-Store the user's profile for a short time (30 days or so) in a separate, secure database.  If the user accidentally deleted their account or changes their mind, this gives us an easy option to restore it.  If the user does not reach out in a reasonable time frame, then their account is permanently deleted from this database as well.
+| # | Date | Decision | Context / Rationale |
+|---|------|----------|-------------------|
+| 1 | 1/29/2026 | Admin structure: top-level admin adds new admins via invite only | Suggested by Dr. Cate for security. Team agreed this is the best approach to prevent unauthorized admin access. |
+| 2 | 1/29/2026 | Add "View Mentorships" feature to Admin portal | Team decided admins should be able to view all active mentorships in the program. |
+| 3 | 1/29/2026 | Separate "account information" from "matching survey" data | Profile fields like name, pronouns, display name, timezone, DOB, role, and profile image to move to account settings; matching criteria to live in a separate survey. |
+| 4 | 1/29/2026 | Define page visibility rules (public vs. logged-in users) | Team agreed to specify which pages are accessible to the public versus authenticated users. |
+| 5 | 1/29/2026 | Add account timeout for security | Team agreed account timeout is a necessary security feature to implement. |
+| 6 | 2/5/2026 | Move to a weighted, data-driven matching survey | Andrew proposed; team agreed to replace the current matching format with a weighted survey for more accurate pairing. |
+| 7 | 2/5/2026 | Remove demographic information from `userProfile` collection | Demographic data (e.g., LGBTQ+, racial/ethnic identity) to be moved out of `userProfile` and into the `menteeProfile`/`mentorProfile` collections as survey questions instead. |
+| 8 | 2/5/2026 | Create a new `matches` collection in Firestore | Needed so both mentor and mentee can access match data. Agreed data points: mentor ID, mentee ID, match ID, timestamp of match. |
+| 9 | 2/19/2026 | Implement in-app messaging with external email notifications | Dr. Cate required that users be notified outside the app (e.g., via email) when they receive messages or matches, so they don't have to actively check the app. |
+| 10 | 2/19/2026 | Non-OSU users should be able to register via admin-generated invite | Dr. Cate requested support for non-OSU users. Team agreed admins can generate a passkey or invite link to allow registration. |
 
-> Option B:
+---
 
-User account deletion happens immediately and is irreversible.  From a security standpoint, this also has some merit as it is less data to store, and once it's gone, it's gone.  However, this could be inconvenient if the user does want their account back to how it was; if they make a new account, we can not guarantee that it will be matched to the same mentors/mentees.
+*Decisions are drawn from team meeting minutes recorded during Winter Term 2026. For feature gaps and future plans, see the [Handoff, Reflections, and Future Work](Handoff,-Reflections,-and-Future-Work) page.*
 
 > Choice and Reasoning: 
 
