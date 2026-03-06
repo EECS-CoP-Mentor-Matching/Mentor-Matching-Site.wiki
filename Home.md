@@ -75,7 +75,8 @@ The journey for creating a Mentor profile is an easy process composed of the fol
 *  Review and contact the mentee(s) that fit the profile you are looking for.
 *  Use our **Streamlined Messaging Feature** to contact and begin conversation with the mentee(s) of your choosing. 
 
-🎥 **[Watch Mentor Profile Setup Video](https://www.youtube.com/watch?v=HGbV7rzwoWU)**
+🎥 **[Watch Mentor Profile Setup Video](https://github.com/user-attachments/assets/5988a655-3238-432d-9bc3-d83402f2907c)**
+
 
 <a name="mentee-section"></a>
 ### 🎓 For Mentees
