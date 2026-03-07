@@ -63,7 +63,6 @@ All screenshots above reflect our current design goals for **Usability**, focusi
 ---
 
 # 📦 Component Library
-# 📦 Component Library
 
 Reusable UI components shared across the Mentor Match portals. All components are located in `src/common/` and built with React, TypeScript, and Material UI (MUI).
 
