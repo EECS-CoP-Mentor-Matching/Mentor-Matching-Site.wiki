@@ -63,9 +63,339 @@ All screenshots above reflect our current design goals for **Usability**, focusi
 ---
 
 # 📦 Component Library
-*Placeholder for the reusable UI component documentation (Buttons, Modals, Forms).*
+# 📦 Component Library
+
+Reusable UI components shared across the Mentor Match portals. All components are located in `src/common/` and built with React, TypeScript, and Material UI (MUI).
 
 ---
 
-# ♿ Accessibility Checklist
-*Placeholder for accessibility checklist.*
+## 🔐 Auth
+
+### `AuthenticatedView`
+Conditionally renders content based on the user's authentication state and role. Redirects unauthenticated or unverified users to `/new-profile`.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Shown to any authenticated user |
+| `mentor` | `ReactElement` | Shown only to users with the mentor role |
+| `mentee` | `ReactElement` | Shown only to users with the mentee role |
+| `admin` | `ReactElement` | Shown only to users with the admin role |
+
+**Usage:**
+```tsx
+<AuthenticatedView mentor={<MentorDashboard />} mentee={<MenteeDashboard />} />
+```
+
+---
+
+### `UnauthenticatedView`
+Renders content only when no user is signed in. Optionally redirects on load.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Content shown to unauthenticated users |
+| `onloadNavigate` | `boolean` | If true, redirects on load |
+| `navigateToRoute` | `string` | Route to redirect unauthenticated users to |
+
+---
+
+## 🧭 Navigation
+
+### `PortalNavigationBar`
+Top navigation bar used across all portals. Styled with the app's brand color (`#d74009`). Wraps `PortalNavigationTabs`.
+
+| Prop | Type | Description |
+|---|---|---|
+| `navItems` | `string[]` | List of tab labels to display |
+| `selected` | `string` | Currently selected tab |
+| `onNavChange` | `(value: string) => void` | Callback when a tab is selected |
+
+---
+
+### `PortalNavigationTabs`
+Renders the individual MUI `Tab` elements inside the navigation bar. Responsive font sizing across breakpoints.
+
+| Prop | Type | Description |
+|---|---|---|
+| `navItems` | `string[]` | Tab labels |
+| `selected` | `string` | Active tab value |
+| `handleNavChange` | `(event, value) => void` | Tab change handler |
+
+---
+
+## 🗂️ Layout
+
+### `ContentContainer`
+Standard page content wrapper with optional title and subtitle. Adds top margin for consistent page spacing.
+
+| Prop | Type | Description |
+|---|---|---|
+| `title` | `string` | Optional page title (h4) |
+| `subtitle` | `string` | Optional subtitle (h6) |
+| `children` | `ReactNode` | Page content |
+| `sx` | `object` | Optional MUI style overrides |
+
+---
+
+### `FormGroupCols`
+Wraps form elements in a vertical (column) flex layout with a `2rem` gap.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Form elements |
+| `style` | `object` | Optional style overrides |
+
+---
+
+### `FormGroupRows`
+Wraps form elements in a horizontal (row) flex layout with a `2rem` gap.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Form elements |
+| `style` | `object` | Optional style overrides |
+
+---
+
+### `FormHeader`
+Renders a styled `<h2>` for form titles. Light gray, normal weight, no bottom margin.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Header text |
+| `style` | `object` | Optional style overrides |
+
+---
+
+### `FormSectionHeader`
+Renders a styled `<h3>` for form section labels. Light gray with a bottom border.
+
+| Prop | Type | Description |
+|---|---|---|
+| `children` | `ReactElement` | Section label text |
+| `style` | `object` | Optional style overrides |
+
+---
+
+## 🔘 Buttons
+
+### `SubmitButton`
+Standard MUI action button with configurable text and width.
+
+| Prop | Type | Default | Description |
+|---|---|---|---|
+| `text` | `string` | — | Button label |
+| `onClick` | `() => void` | — | Click handler |
+| `disabled` | `boolean` | `false` | Disables the button |
+| `widthMulti` | `number` | `10` | Width multiplier in `rem` (value × 100rem) |
+
+---
+
+### `WarningButton`
+Dark red MUI button for destructive or cautionary actions.
+
+| Prop | Type | Description |
+|---|---|---|
+| `text` | `string` | Button label |
+| `onClick` | `() => void` | Click handler |
+| `widthMulti` | `number` | Width multiplier in `rem` |
+| `children` | `ReactElement` | Optional child elements (e.g. icons) |
+
+---
+
+### `EditButton`
+Icon-only button using the MUI `EditIcon`. Turns dark gray on hover.
+
+| Prop | Type | Description |
+|---|---|---|
+| `onClick` | `() => void` | Click handler |
+
+---
+
+### `DeleteButton`
+Icon-only button using the MUI `DeleteIcon`. Turns red on hover.
+
+| Prop | Type | Description |
+|---|---|---|
+| `onClick` | `() => void` | Click handler |
+
+---
+
+## 📝 Form Inputs
+
+### `TextInputControl`
+Styled single-line text input with optional validation, label, read-only mode, and sensitive (masked) input support.
+
+| Prop | Type | Description |
+|---|---|---|
+| `label` | `string` | Input label |
+| `value` | `any` | Controlled value |
+| `onInput` | `(value: string) => void` | Called on every keystroke |
+| `onInputValidation` | `(value: string) => boolean` | Validates input as user types |
+| `onSubmit` | `() => void` | Called on Enter key |
+| `onSubmitValidation` | `(value: string) => boolean` | Validates before submit |
+| `readonly` | `boolean` | Makes field read-only |
+| `sensitive` | `boolean` | Masks input (e.g. passwords) |
+| `widthMulti` | `number` | Width multiplier in `rem` |
+| `editColor` | `string` | Custom underline color |
+
+---
+
+### `TextAreaControl`
+Multi-line auto-resizing text area with a label.
+
+| Prop | Type | Description |
+|---|---|---|
+| `label` | `string` | Field label |
+| `onInput` | `(value: string) => void` | Called on change |
+
+---
+
+### `CheckBoxControl`
+Labeled checkbox using MUI `Checkbox` and `FormLabel`.
+
+| Prop | Type | Description |
+|---|---|---|
+| `label` | `string` | Checkbox label |
+| `checked` | `boolean` | Controlled checked state |
+| `onChange` | `(isChecked: boolean) => void` | Change handler |
+| `readOnly` | `boolean` | Makes checkbox read-only |
+
+---
+
+### `DropDownControl`
+Autocomplete dropdown using MUI `Autocomplete`. Accepts a list of `DropDownOption` objects.
+
+| Prop | Type | Description |
+|---|---|---|
+| `options` | `DropDownOption[]` | List of `{ id, label }` options |
+| `label` | `string` | Dropdown label |
+| `onSelect` | `(id, label) => void` | Called when an option is selected |
+| `selectedValue` | `any` | Controlled value |
+| `valueIs` | `'id' \| 'label'` | What value is passed to `onSelect` |
+| `widthMulti` | `number` | Width multiplier in `rem` |
+
+---
+
+### `ErrorMessage`
+Displays a red error message when `errorState.isError` is true.
+
+| Prop | Type | Description |
+|---|---|---|
+| `errorState` | `ErrorState` | Object with `isError: boolean` and `errorMessage: string` |
+
+**Helper exports:**
+- `parseError(error)` — converts a caught error into an `ErrorState`
+- `resetError()` — returns a cleared `ErrorState`
+
+---
+
+## 🪟 Modals
+
+### `ModalWrapper`
+General-purpose centered modal with a close button (X) in the top-right corner. Scrollable content up to 90% of viewport height.
+
+| Prop | Type | Description |
+|---|---|---|
+| `open` | `boolean` | Controls visibility |
+| `setIsOpen` | `(open: boolean) => void` | Close handler |
+| `children` | `ReactElement` | Modal content |
+
+---
+
+### `PopupMessage`
+Simple message modal with optional action button and optional close (X) button.
+
+| Prop | Type | Description |
+|---|---|---|
+| `message` | `string` | Message to display |
+| `open` | `boolean` | Controls visibility |
+| `setIsOpen` | `(open: boolean) => void` | Close handler |
+| `actionButton` | `() => any` | Optional action callback |
+| `actionMessage` | `string` | Label for the action button |
+| `hideX` | `boolean` | Hides the close button if `true` |
+
+---
+
+### `LoadingMessage`
+Centered modal overlay displaying a message and a CSS spinner while loading.
+
+| Prop | Type | Description |
+|---|---|---|
+| `message` | `string` | Loading text to display |
+| `loading` | `boolean` | Controls visibility |
+| `timeoutSeconds` | `number` | Optional timeout duration |
+
+---
+
+### `ProfileCard`
+Card component displaying a user's match profile with technical and professional interest chips. Includes edit and delete icon buttons.
+
+| Prop | Type | Description |
+|---|---|---|
+| `profile` | `DocItem<MatchProfile>` | Match profile data |
+| `onEdit` | `(event) => void` | Edit button handler |
+| `onDelete` | `(event) => void` | Delete button handler |
+
+---
+
+### `ProfileForm`
+Form for creating or editing a match profile. Loads technical interests, professional interests, and experience levels from Firestore via `interestsService`.
+
+| Prop | Type | Description |
+|---|---|---|
+| `onSubmit` | `(data: ProfileFormData) => void` | Submit handler |
+| `initialProfileFormData` | `ProfileFormData` | Optional pre-filled values for edit mode |
+
+---
+
+## 💬 Messaging
+
+### `Messages`
+Displays a user's inbound messages in a list. Includes a delete confirmation dialog and a link to send a new message. Admin view hides the send message link.
+
+| Prop | Type | Description |
+|---|---|---|
+| `userProfile` | `UserProfile` | The user whose messages to display |
+| `adminView` | `Boolean` | Hides send message link when `true` |
+
+---
+
+### `SendMessageForm`
+Form for composing and sending a message to another user. Populates a recipient dropdown from all user profiles. Redirects to `/mentee-portal` after sending.
+
+*No props — reads current user from Redux store.*
+
+---
+
+## 🎯 Matching
+
+### `WeightSelector`
+Allows users to set their matching preference weights (1–5) for Career & Technical Interests, Life Experiences, and Languages. Includes quick-select priority presets and individual sliders.
+
+| Prop | Type | Description |
+|---|---|---|
+| `weights` | `UserWeights` | Current weight values |
+| `onChange` | `(weights: UserWeights) => void` | Called when any weight changes |
+| `disableLifeExperiences` | `boolean` | Disables and zeroes out the Life Experiences slider |
+
+---
+
+### `ExpandableMatchCategory`
+Collapsible section showing a match compatibility score for a single category. Displays green checkmarks for overlapping items and red X marks for mismatches.
+
+| Prop | Type | Description |
+|---|---|---|
+| `categoryName` | `string` | Category label (e.g. "Career & Technical Interests") |
+| `score` | `number` | Compatibility score (0–100) |
+| `userItems` | `string[]` | Current user's items in this category |
+| `matchItems` | `string[]` | Matched user's items in this category |
+| `matchProfile` | `any` | Optional full match profile (used for detailed race display) |
+| `icon` | `ReactNode` | Optional icon displayed next to the category name |
+| `defaultExpanded` | `boolean` | Whether the section starts expanded |
+
+---
+
+*All components are located in `src/common/`. See individual files for import paths.*
+
+
