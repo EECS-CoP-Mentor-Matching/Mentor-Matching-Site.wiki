@@ -1,7 +1,7 @@
 
 ***
 # User Guide and Walkthrough
-
+[Download a PDF Guide here!](https://drive.google.com/file/d/18Eae37_ofj9iTaKKcaXw_KlVNGXBrCyc/view?usp=sharing)
 ## Mentee Portal
 Upon logging in to a mentee account, you are prompted to create a "new profile." Users may select their technical and career interests, fill out demographic and language info, and weight questions based on the criteria that matter most to their mentorship experience. Users may view active profiles in the "Active Profiles" Tab.
 <p align="center">
