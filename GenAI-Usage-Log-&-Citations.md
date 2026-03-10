@@ -552,12 +552,14 @@ Claude debugged CSS inheritance issues, identified service API limitations, desi
 
 ## Session 24: Non-OSU Sign Up Flow
 
-### Received assistance from Microsoft Copilot on:
+### Work Completed:
 
 - Designing the rules for Firebase to allow any email address to sign up
 - Gate them out of most of the database until they are approved
 - Set up an "admin" flag for our admin accounts so that only they can make changes to pending users.
 - Overall workflow of non-OSU signup and approval
+
+### AI Contribution:
 
 This solution was assisted by Microsoft Copilot. [This transcript](https://copilot.microsoft.com/shares/CGHZiEpgKk8FzDxD2x9PR) documents the GenAI interaction that led to my solution.
 
