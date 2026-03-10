@@ -31,7 +31,7 @@
 21. [Profile Fields Phases 2-3](#session-21-profile-fields-phases2-3)
 22. [ProfileId Index Bug Fix](#session-22-profileid-index-bug)
 23. [Portal UI Fixes & Login Redesign](#session-23-portal-ui-fixes)
-
+24. [Non-OSU Signup Flow](#session-24-non-osu-sign-up-flow)
 ---
 
 ## Session 1: Weighted Matching Algorithm
@@ -550,6 +550,19 @@ Claude debugged CSS inheritance issues, identified service API limitations, desi
 
 ---
 
+## Session 24: Non-OSU Sign Up Flow
+
+### Received assistance from Microsoft Copilot on:
+
+- Designing the rules for Firebase to allow any email address to sign up
+- Gate them out of most of the database until they are approved
+- Set up an "admin" flag for our admin accounts so that only they can make changes to pending users.
+- Overall workflow of non-OSU signup and approval
+
+This solution was assisted by Microsoft Copilot. [This transcript](https://copilot.microsoft.com/shares/CGHZiEpgKk8FzDxD2x9PR) documents the GenAI interaction that led to my solution.
+
+---
+
 ## Overall AI Contribution Summary
 
 ### Claude's Role Across All Sessions
@@ -660,10 +673,10 @@ Claude debugged CSS inheritance issues, identified service API limitations, desi
 
 This project demonstrates effective human-AI collaboration in full-stack web development. Claude provided technical implementation support, debugging assistance, and architectural guidance while the human developer maintained project direction and made all critical decisions. The result is a robust, type-safe, and user-friendly mentor matching platform with comprehensive features and clean, maintainable code.
 
-**Total Development Time:** ~23 sessions over 3 weeks  
+**Total Development Time:** ~24 sessions over 3 weeks  
 **All code was reviewed and approved by the human developer before implementation.**
 
 ---
 
-*Last Updated: March 6, 2026*  
+*Last Updated: March 9, 2026*  
 *Document Generated: For OSU EECS Mentor Match GitHub Wiki*
