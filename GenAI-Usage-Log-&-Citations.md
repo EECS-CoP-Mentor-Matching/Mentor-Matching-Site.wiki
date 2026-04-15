@@ -32,6 +32,7 @@
 22. [ProfileId Index Bug Fix](#session-22-profileid-index-bug)
 23. [Portal UI Fixes & Login Redesign](#session-23-portal-ui-fixes)
 24. [Non-OSU Signup Flow](#session-24-non-osu-sign-up-flow)
+25. [Update Send Message Form UI](#session-25-update-send-message-form-ui)
 ---
 
 ## Session 1: Weighted Matching Algorithm
@@ -562,6 +563,21 @@ Claude debugged CSS inheritance issues, identified service API limitations, desi
 ### AI Contribution:
 
 This solution was assisted by Microsoft Copilot. [This transcript](https://copilot.microsoft.com/shares/CGHZiEpgKk8FzDxD2x9PR) documents the GenAI interaction that led to my solution.
+
+---
+
+## Session 25: Update Send Message Form UI
+
+### Work Completed:
+
+- Changed form components to use Materials UI for a more uniform and polished look
+- Adjusted size and formatting of the components.
+- Overall formatting layout/spacing
+- Ensure that events still fire when the button is clicked, and so on.
+
+### AI Contribution:
+
+This solution was assisted by Microsoft Copilot. [This transcript](https://copilot.microsoft.com/shares/ycfVFJo3Q1m66auiVbQ2P) documents the GenAI interaction that led to my solution.
 
 ---
 
