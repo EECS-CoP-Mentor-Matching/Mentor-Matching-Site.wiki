@@ -33,6 +33,7 @@
 23. [Portal UI Fixes & Login Redesign](#session-23-portal-ui-fixes)
 24. [Non-OSU Signup Flow](#session-24-non-osu-sign-up-flow)
 25. [Update Send Message Form UI](#session-25-update-send-message-form-ui)
+26. [Unit Tests for Account Creation](#session-26-unit-tests-for-account-creation)
 ---
 
 ## Session 1: Weighted Matching Algorithm
@@ -578,6 +579,21 @@ This solution was assisted by Microsoft Copilot. [This transcript](https://copil
 ### AI Contribution:
 
 This solution was assisted by Microsoft Copilot. [This transcript](https://copilot.microsoft.com/shares/ycfVFJo3Q1m66auiVbQ2P) documents the GenAI interaction that led to my solution.
+
+---
+
+## Session 26: Unit Tests for Account Creation
+
+### Work Completed:
+
+- Added Unit Tests for userDB functions related to account creation
+- Added Unit Tests for userService functions used by our forms
+- Added Unit Tests for the checks inside the forms themselves (such as for a valid email address)
+- Testing includes OSU and non-OSU email addresses.
+
+### AI Contribution:
+
+This solution was assisted by Claude.AI. [This transcript](https://claude.ai/share/e600ca94-e72a-4e10-81c4-47b882e3c222) documents the GenAI interaction that led to my solution.
 
 ---
 
