@@ -16,7 +16,7 @@
 
 <hr>
 
-## 4/02/2026 For up-to-date information on Mentor Match services, visit the [User Guide](https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/wiki/User-Guide)
+## 4/29/2026 For up-to-date information on Mentor Match services, visit the [User Guide](https://github.com/EECS-CoP-Mentor-Matching/Mentor-Matching-Site/wiki/User-Guide)
 
 ---
 
