@@ -37,23 +37,13 @@ Upon logging in to an admin account, you should see the dashboard with a navigat
 * By clicking on any of the users, you will be brought to a form for viewing or editing their profile. To avoid accidental changes, the fields are locked until you click on the Edit Profile button on the bottom, which will then toggle into a Save Profile button to finalize your changes.
 <img width="1144" height="1880" alt="image" src="https://github.com/user-attachments/assets/7f38f95e-0fd2-4725-b272-1d495f084fb3" />
 
-### View Reports
-(Placeholder)
-
-### Settings
-#### Add Survey Question
-* The Settings section allows you to edit and test the survey questions.  You can create a new survey question and its related options at the top of the section.  Note that you can tailor the question prompt for mentees and mentors individually.
-<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/75d181c7-4f7c-48ae-97c7-4734664b439a" />  
-
-#### Preview Survey Form
-
-* You can then view a preview of the survey questions form down below.  This form will update with any newly added questions and their options.
-<img width="1778" height="1458" alt="image" src="https://github.com/user-attachments/assets/f1714006-6863-407d-bf4f-ba3d9a6a4832" />  
-
+### Manage Mentorships
+* Displays a table with matched mentee and mentor pairs, status, match %, and matched on date. By clicking on any of the users, you will be rerouted to edit their profile, similarly to the Manage Users functionality.
+<img width="1898" height="1691" alt="image" src="https://github.com/user-attachments/assets/2ab64d90-409c-4d80-818a-27b49fdf9789" />
 
 ### User Feedback
-* (Placeholder)
-<img width="1780" height="925" alt="image" src="https://github.com/user-attachments/assets/4a244ad1-841a-4c70-83c3-90a3b6a4b0f6" />
+* This section displays all active feedback messages from users which can be managed by admins. By clicking "Post Review on Home Page," admins can display the message on the home page.
+<img width="1898" height="2546" alt="image" src="https://github.com/user-attachments/assets/ae59542b-a3ea-4364-a7eb-62f6d415e0cf" />
 
 ### Testing
 * This section will allow you to test the matching system between mentors and mentees. As changes to the algorithm roll out, you can use this section to quickly create test user accounts and run matching scenarios.
