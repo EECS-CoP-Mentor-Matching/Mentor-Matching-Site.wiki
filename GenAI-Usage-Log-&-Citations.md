@@ -35,6 +35,7 @@
 25. [Update Send Message Form UI](#session-25-update-send-message-form-ui)
 26. [Unit Tests for Account Creation](#session-26-unit-tests-for-account-creation)
 27. [Unit Tests for Account Updates](#session-27-unit-tests-for-account-updatingediting)
+27. [Formatting Messages Component](#session-28-formatting-messages-component)
 ---
 
 ## Session 1: Weighted Matching Algorithm
@@ -610,6 +611,19 @@ This solution was assisted by Claude.AI. [This transcript](https://claude.ai/sha
 ### AI Contribution:
 
 This solution was assisted by Claude.AI. [This transcript](https://docs.google.com/document/d/1_-eqkbKeCXulzi1Xs5qiGNWvpQEXQA8RifSvKfMFPJM/edit?usp=sharing) documents the GenAI interaction that led to my solution.
+
+---
+
+## Session 28: Formatting Messages Component
+
+### Work Completed:
+
+- When displayed inside another main component, like a pop-out list, the message details hugged the left side.
+- Used Claude.AI to assist with formatting and adding a little space for aesthetic purposes.
+
+### AI Contribution:
+
+This solution was assisted by Claude.AI [This transcript](https://claude.ai/share/3582774f-21d5-455a-abd0-115bbedbc9c7) documents the GenAI interaction that led to my solution.
 
 ---
 
