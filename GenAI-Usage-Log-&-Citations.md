@@ -34,6 +34,7 @@
 24. [Non-OSU Signup Flow](#session-24-non-osu-sign-up-flow)
 25. [Update Send Message Form UI](#session-25-update-send-message-form-ui)
 26. [Unit Tests for Account Creation](#session-26-unit-tests-for-account-creation)
+27. [Unit Tests for Account Updates](#session-27-unit-tests-for-account-updatingediting)
 ---
 
 ## Session 1: Weighted Matching Algorithm
@@ -594,6 +595,21 @@ This solution was assisted by Microsoft Copilot. [This transcript](https://copil
 ### AI Contribution:
 
 This solution was assisted by Claude.AI. [This transcript](https://claude.ai/share/e600ca94-e72a-4e10-81c4-47b882e3c222) documents the GenAI interaction that led to my solution.
+
+---
+
+## Session 27: Unit Tests for Account Updating/Editing
+
+### Work Completed:
+
+- Added Unit Tests for retrieving, updating and deleting user profiles
+- Added Unit Tests for update functionality, such as personal information and contact details. 
+- Checks that admin functions activate/deactivate when they should (such as confirmation dialogs for changing role)
+- Tests for account and profile deletion.
+
+### AI Contribution:
+
+This solution was assisted by Claude.AI. [This transcript](https://docs.google.com/document/d/1_-eqkbKeCXulzi1Xs5qiGNWvpQEXQA8RifSvKfMFPJM/edit?usp=sharing) documents the GenAI interaction that led to my solution.
 
 ---
 
